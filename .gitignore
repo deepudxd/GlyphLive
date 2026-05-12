@@ -1,0 +1,86 @@
+# ===========================
+# Android / Kotlin Project
+# ===========================
+
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+build/
+
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local configuration (contains SDK path)
+local.properties
+
+# ===========================
+# IDE — Android Studio / IntelliJ
+# ===========================
+*.iml
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+
+# ===========================
+# Kotlin
+# ===========================
+.kotlin/
+
+# ===========================
+# OS Generated Files
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# SDK / AAR files
+# ===========================
+# Download SDK separately — see README
+*.aar
+
+# ===========================
+# Signing / Keystore
+# ===========================
+*.jks
+*.keystore
+signing.properties
+
+# ===========================
+# Logs & Crash Reports
+# ===========================
+*.log
+*.hprof
+
+# ===========================
+# Misc
+# ===========================
+captures/
+.externalNativeBuild/
+.cxx/
+*.swp
+*~
